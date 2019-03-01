@@ -1,6 +1,6 @@
 Welcome to the Quant_P4 wiki!
 
-Google Play Data Column Description <br>
+Google Play Data Column Description <br><br>
 **id:** the app’s unique identifier in the Google Play Store<br><br>
 **title:** the app’s title<br><br>
 **category:** the category in which the app is listed<br><br>
